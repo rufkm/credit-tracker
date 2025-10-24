@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Credit Card Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Credit Card Tracker</h1>
+
+    <div class="card-form">
+      <h2>Add a New Card</h2>
+      <input type="text" id="cardName" placeholder="Card Name">
+      <input type="text" id="cardCompany" placeholder="Card Company">
+      <input type="text" id="cardCategory" placeholder="Card Category">
+      <input type="number" id="cardLimit" placeholder="Credit Limit">
+      <input type="date" id="cardDate" placeholder="Date Obtained">
+      <button id="addCardBtn">Add Card</button>
+    </div>
+
+    <div class="totals">
+      <h2>Totals</h2>
+      <p>Total Credit: $<span id="totalCredit">0</span></p>
+      <p>Max Utilization (30% of total): $<span id="totalUtilization">0</span></p>
+    </div>
+
+    <div class="cards-list">
+      <h2>Your Cards</h2>
+      <table id="cardsTable">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Company</th>
+            <th>Category</th>
+            <th>Limit</th>
+            <th>30% Utilization</th>
+            <th>Date Obtained</th>
+            <th>Next Eligible Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Cards will appear here -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
